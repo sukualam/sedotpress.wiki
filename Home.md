@@ -8,10 +8,15 @@ this is correct htaccess for sub-directory "blog"
 
 
 `RewriteEngine On`
+
 `RewriteBase /blog/`
+
 `RewriteRule ^index.php$ - [L]`
+
 `RewriteCond %{REQUEST_FILENAME} !-f`
+
 `RewriteCond %{REQUEST_FILENAME} !-d`
+
 `RewriteRule . /blog/index.php [L]`
 
 example: http://edwin799.my.id/blog/backstage
